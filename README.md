@@ -231,3 +231,7 @@ PRIVACY.md                   What is stored, where, and why
 ## Contributing
 
 Open an issue with a screenshot of anything that still looks wrong or is hard to use. Pull requests are welcome; run `npm test` first.
+
+## License
+
+[GPL-3.0](LICENSE). The Outfit font is under the SIL Open Font License (`fonts/OFL.txt`), and the test pages in `test/site` are based on StumbleChat's own pages, which belong to StumbleChat.
